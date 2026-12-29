@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 248｜Old Travel Journal
+# XXD Panel 248｜Watercolour Bleed · Light Ink Linework · Letter from Afar
 
 **Paints the impression your photo leaves, not everything in it: a travel-journal page in ink and watercolour.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+After taking a photo on a trip, you might not expect it to become a postmarked letter, with the original photo still at the top and a watercolour painting with handwritten text below.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="The nib leads your eye to a small word"><br><strong>The nib leads your eye to a small word</strong><br>In the fountain pen image, “hello” beside the nib is written in fine, small lettering. After passing over the large Japanese characters at upper left, your eye quickly catches the black reflection along the pen's neck. Then it follows the pen as it angles down to the nib, and comes to rest on that little word.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="A hotel sticker doubles as a postmark"><br><strong>A hotel sticker doubles as a postmark</strong><br>In the image of piled suitcases, the outer edges of the hard-sided suitcases bleed into rough watercolour borders. The hotel sticker is still on one case; its building and lettering also appear inside the round postmark at lower left, with wavy lines trailing behind it, so the hotel label takes on a second role as a postmark.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The elements in the image each play a part. The watercolour subject and large handwritten headline catch your eye, while the faded postmark and little bits of writing in the corners step back and quietly support them. In your prompt, describe the subject and large lettering clearly, then make the postmark and small writing pale and tuck them into the corners.
+
+Copy this line:
+
+> Transparent watercolour and light ink linework on rough-textured ivory paper, colours brightened from the original photo, the subject's outer edges bleeding naturally into the paper; generous blank space, with a pale handwritten phrase and one faded postmark tucked into the corners.
+
+**When to use it:** Small objects and window views snapped along the way: suitcases, notebooks, compasses, and the view from a train window.
+
+**Formerly:** Old Travel Journal<br>**Keywords:** Old travel journal · Pale watercolour · Light ink · Paper · Incomplete story · Bright and clear
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 248 prompt.
 
-- **What it looks like:** Only a few clues that stand for the photo are kept, drawn in light ink line and transparent watercolour that blooms naturally and keeps its pigment granules and paused strokes. Colours are brighter and clearer than the original: sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink, with plenty of warm white paper to breathe and a touch of warm orange or gold like sunlight. The subject can be small, off-centre or against the edge; a stamp or collage scrap appears only once or twice. A line or two of handwritten-style place names, short phrases or notes go with it.
-- **Keywords:** Old travel journal · Pale watercolour · Light ink · Paper · Incomplete story · Bright and clear
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

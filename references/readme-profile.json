@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 248｜Old Travel Journal: paints not everything in a photo but the impression it leaves — the key subject in light ink line and transparent watercolour that spreads naturally with pigment granulation and paused strokes, on textured paper with a rare stamp or collage scrap, in colours brighter and clearer than the photo (sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink) over plenty of warm white, the subject small, off-centre or cropped, and a line or two of handwritten travel-journal text. It avoids faded sepia or dull muted vintage filters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-248 or asks for travel-journal, ink-and-watercolour sketchbook illustration from a photo.",
+  "skill_description": "XXD Panel 248｜Watercolour Bleed · Light Ink Linework · Letter from Afar: paints not everything in a photo but the impression it leaves — the key subject in light ink line and transparent watercolour that spreads naturally with pigment granulation and paused strokes, on textured paper with a rare stamp or collage scrap, in colours brighter and clearer than the photo (sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink) over plenty of warm white, the subject small, off-centre or cropped, and a line or two of handwritten travel-journal text. It avoids faded sepia or dull muted vintage filters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-248 or asks for travel-journal, ink-and-watercolour sketchbook illustration from a photo. Formerly Old Travel Journal.",
   "short_description": "晕边水彩·轻墨线稿·越洋邮简：把看完照片后留下的印象画成淡水彩和轻墨的旅行手记一页",
   "zh-CN": {
     "name": "晕边水彩·轻墨线稿·越洋邮简",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Old Travel Journal",
+    "name": "Watercolour Bleed · Light Ink Linework · Letter from Afar",
+    "old_name": "Old Travel Journal",
+    "open": "After taking a photo on a trip, you might not expect it to become a postmarked letter, with the original photo still at the top and a watercolour painting with handwritten text below.",
+    "points": [
+      {
+        "title": "The nib leads your eye to a small word",
+        "text": "In the fountain pen image, “hello” beside the nib is written in fine, small lettering. After passing over the large Japanese characters at upper left, your eye quickly catches the black reflection along the pen's neck. Then it follows the pen as it angles down to the nib, and comes to rest on that little word.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "A hotel sticker doubles as a postmark",
+        "text": "In the image of piled suitcases, the outer edges of the hard-sided suitcases bleed into rough watercolour borders. The hotel sticker is still on one case; its building and lettering also appear inside the round postmark at lower left, with wavy lines trailing behind it, so the hotel label takes on a second role as a postmark.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "The elements in the image each play a part. The watercolour subject and large handwritten headline catch your eye, while the faded postmark and little bits of writing in the corners step back and quietly support them. In your prompt, describe the subject and large lettering clearly, then make the postmark and small writing pale and tuck them into the corners.",
+    "trick_prompt": "Transparent watercolour and light ink linework on rough-textured ivory paper, colours brightened from the original photo, the subject's outer edges bleeding naturally into the paper; generous blank space, with a pale handwritten phrase and one faded postmark tucked into the corners.",
+    "when": "Small objects and window views snapped along the way: suitcases, notebooks, compasses, and the view from a train window.",
     "tagline": "Paints the impression your photo leaves, not everything in it: a travel-journal page in ink and watercolour.",
     "look": "Only a few clues that stand for the photo are kept, drawn in light ink line and transparent watercolour that blooms naturally and keeps its pigment granules and paused strokes. Colours are brighter and clearer than the original: sky blue, lake teal, fresh green, warm yellow, coral orange, peach pink, with plenty of warm white paper to breathe and a touch of warm orange or gold like sunlight. The subject can be small, off-centre or against the edge; a stamp or collage scrap appears only once or twice. A line or two of handwritten-style place names, short phrases or notes go with it.",
     "traits": ["Old travel journal", "Pale watercolour", "Light ink", "Paper", "Incomplete story", "Bright and clear"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "古い旅の手帖",
-    "tagline": "写真のすべてではなく、見たあとに残った印象を描きます。淡い墨と水彩の旅の手帖の一ページです。",
+    "name": "水彩のにじみ・淡墨線画・海を越える便り",
+    "old_name": "古い旅の手帖",
+    "open": "出かけた先で写真を撮っても、それが消印のある手紙になるとは思わないかもしれません。上には元の写真が残り、下では水彩と手書きの文字に姿を変えています。",
+    "points": [
+      {
+        "title": "ペン先が小さな言葉へ導く",
+        "text": "万年筆の絵では、ペン先のそばにある「hello」が、細く小さく書かれています。左上の大きな日本語の文字から、視線はすっとペン先の付け根を走る黒い反射へ引き寄せられます。そこから斜めに伸びるペン先をたどると、ちょうどこの小さな言葉で止まります。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "ホテルのステッカーが消印にも",
+        "text": "スーツケースが積まれた絵では、硬いケースの縁が、毛羽立った水彩のにじみになっています。ケースに貼られたホテルのステッカーはそのまま残り、建物と文字が左下の丸いスタンプにも刷り込まれています。丸いスタンプから波線が伸びていて、ホテルのマークは消印のようにも見えます。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "この絵では、役割が分かれています。水彩の主役と大きな手書きの見出しが目を引き、薄く押されたスタンプと隅の小さな文字は、控えめに全体を支えています。プロンプトを書くときは、主役と大きな文字を具体的に描写し、スタンプと小さな文字は薄くして隅に置けば大丈夫です。",
+    "trick_prompt": "粗い質感の生成り色の紙に、透明水彩と淡墨の線画で描く。色は元の写真をもとに明るく調整し、主役の輪郭は自然に紙へにじませる。広い余白を取り、隅に薄い手書きの短い言葉と、淡く押されたスタンプを1つ添える。",
+    "when": "旅先で何気なく撮った小物や窓辺の景色に。スーツケース、ノート、コンパス、列車の窓の外など。",
+    "tagline": "写真のすべてを描くのではなく、見たあとに心に残る印象だけを描きます。淡墨と淡い水彩で綴る、旅の手記の1ページです。",
     "look": "写真を代表するいくつかの手がかりだけを残し、淡い墨の線と透明水彩で描きます。水彩は自然ににじみ、顔料の粒や筆の止まりも残ります。色は元の写真より明るく澄んでいます：空色、湖の青緑、若葉の緑、暖かな黄色、コーラルオレンジ、ピーチピンク。温かな白い紙をたっぷり残して呼吸させ、日差しのような暖かいオレンジや金色をひと差し。主役は小さくても、中心からずれても、端に寄ってもかまいません。スタンプやコラージュの切れ端は一、二か所だけ。手書き風の地名や短い言葉、注記を一、二行添えます。",
-    "traits": ["古い旅の手帖", "淡い水彩", "淡い墨", "紙", "語りきらない物語", "明るく澄んだ色"],
+    "traits": ["古い旅の手記", "淡い水彩", "淡墨", "紙", "不完全な物語", "明るく澄んだ印象"],
     "good": [
       "旅先の場所：海辺の町、街角のカフェ、山小屋、湖畔の桟橋",
       "日差しと色のある風景の一部分：花の咲いた木、小舟、青い窓",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "오래된 여행 수첩",
-    "tagline": "사진의 전부가 아니라 보고 난 뒤 남은 인상을 그립니다. 옅은 먹과 수채로 된 여행 수첩 한 페이지.",
+    "name": "번진 수채화 · 옅은 먹선 · 바다 건너 온 편지",
+    "old_name": "오래된 여행 수첩",
+    "open": "외출해서 사진을 찍고 나면, 그 사진이 소인이 찍힌 편지로 바뀔 거라고는 아마 생각하지 못했을 거예요. 위쪽에는 원본 사진이 남아 있고, 아래쪽은 수채화와 손글씨로 바뀌어 있어요.",
+    "points": [
+      {
+        "title": "펜촉이 작은 단어로 시선을 이끌어요",
+        "text": "만년필 그림에서는 펜촉 옆에 쓰인 'hello'가 가늘고 작아요. 시선은 왼쪽 위의 큰 일본어 글자를 훑다가 금세 펜 목 부분의 검은 반사광에 붙잡혀요. 이어 비스듬히 내려오는 펜촉을 따라가면 딱 이 작은 단어에 멈춰요.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "호텔 스티커가 소인 노릇도 해요",
+        "text": "여행 가방이 쌓인 그림에서는 딱딱한 여행 가방의 가장자리가 거친 수채화 테두리로 번져 있어요. 가방에 붙은 호텔 스티커는 그대로 남아 있고, 건물과 글자는 왼쪽 아래의 둥근 소인 안에도 찍혀 있어요. 소인에는 물결선까지 이어져 있어서, 이 호텔 표식은 소인 역할까지 하게 됐어요.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "이 그림에서는 요소마다 역할이 나뉘어 있어요. 수채화로 그린 주인공과 큼직한 손글씨 제목은 눈길을 끌고, 옅게 찍힌 소인과 모서리의 작은 글씨는 뒤로 물러나 받쳐 줘요. 프롬프트를 쓸 때 주인공과 큰 글씨는 또렷하게 적고, 소인과 작은 글씨는 옅게 해서 모서리에 두면 돼요.",
+    "trick_prompt": "거친 결의 미색 종이에 투명 수채화와 옅은 먹선으로 그리기, 원본 사진에서 가져온 색을 더 밝게 조정하고 주인공의 가장자리는 종이 속으로 자연스럽게 번지게 하기; 넓은 여백, 모서리에 옅은 손글씨 짧은 문구와 희미한 소인 하나",
+    "when": "여행 중 무심코 찍은 작은 물건과 창밖 풍경: 여행 가방, 노트, 나침반, 기차 창밖.",
+    "tagline": "사진 속 모든 것을 그리는 대신, 보고 난 뒤 남은 인상을 그려요. 옅은 먹선과 옅은 수채화로 담아낸 오래된 여행 수첩 한 페이지예요.",
     "look": "사진을 대표하는 몇 가지 단서만 남겨 옅은 먹선과 투명 수채로 그립니다. 수채는 자연스럽게 번지고 안료 입자와 붓이 멈춘 자국이 남습니다. 색은 원본보다 밝고 맑습니다: 하늘색, 호수 같은 청록, 연두, 따뜻한 노랑, 코랄 오렌지, 복숭아 분홍. 따뜻한 흰 종이를 넉넉히 남겨 숨을 틔우고, 햇살처럼 따뜻한 주황이나 금빛을 살짝 얹습니다. 주인공은 작거나 치우치거나 가장자리에 붙어도 되고, 도장이나 콜라주 조각은 한두 군데만 나옵니다. 손글씨 느낌의 지명이나 짧은 문장, 메모를 한두 줄 곁들입니다.",
-    "traits": ["오래된 여행 수첩", "옅은 수채", "옅은 먹", "종이", "다 말하지 않는 이야기", "밝고 맑은 색"],
+    "traits": ["오래된 여행 수첩", "옅은 수채화", "옅은 먹선", "종이", "불완전한 서사", "밝고 맑은 느낌"],
     "good": [
       "여행지의 장소: 바닷가 마을, 길모퉁이 카페, 산속 오두막, 호숫가 선착장",
       "햇살과 색이 있는 풍경의 한 부분: 꽃 핀 나무, 작은 배, 파란 창문",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "دفتر رحلات قديم",
-    "tagline": "لا يرسم كل ما في صورتك بل الانطباع الذي تتركه: صفحة من دفتر رحلات بحبر خفيف وألوان مائية فاتحة.",
+    "name": "انتشار ألوان مائية · رسم خفيف بالحبر · رسالة عبر المحيط",
+    "old_name": "دفتر رحلات قديم",
+    "open": "بعد أن تلتقط صوراً في نزهة، قد لا يخطر ببالك أنها يمكن أن تصبح رسالة عليها ختم بريد، تبقى الصورة الأصلية في أعلاها، بينما يتحول الجزء السفلي منها إلى ألوان مائية وكتابة يدوية.",
+    "points": [
+      {
+        "title": "سنّ القلم يقود العين إلى كلمة صغيرة",
+        "text": "في صورة قلم الحبر، كُتبت كلمة «hello» بجوار سنّ القلم بخط رفيع وصغير. بعد المرور على الكتابة اليابانية الكبيرة في أعلى اليسار، تجذب العين سريعاً لمعة سوداء على عنق القلم. ثم تنزلق العين مع اتجاه القلم المائل إلى السنّ، وتتوقف عند هذه الكلمة الصغيرة.",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "ملصق الفندق يؤدي دور ختم البريد أيضاً",
+        "text": "في صورة الحقائب المكدّسة، تتحول الحواف الخارجية للحقيبة الصلبة إلى حواف خشنة تبدو مرسومة بالألوان المائية. يبقى ملصق الفندق على الحقيبة، ثم يُطبع المبنى والكلمات الموجودة عليه داخل ختم دائري أسفل اليسار، يمتد منه خط متموّج. وهكذا يكتسب ملصق الفندق وظيفة ختم البريد أيضاً.",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "في هذا المشهد توزيع واضح للأدوار: يتولى العنصر الرئيسي المرسوم بالألوان المائية والعنوان الكبير المكتوب بخط اليد جذب الانتباه، بينما يتراجع ختم البريد الخافت والكلمات الصغيرة عند الزوايا ليسندا المشهد بهدوء. عند كتابة الموجّه، صِف العنصر الرئيسي والحروف الكبيرة بوضوح، واجعل الختم والكلمات الصغيرة باهتة وضعها عند الزوايا.",
+    "trick_prompt": "ألوان مائية شفافة مع رسم خطي خفيف بالحبر على ورق عاجي خشن الملمس، تُستخرج الألوان من الصورة الأصلية مع زيادة سطوعها، وتذوب الحواف الخارجية للعنصر الرئيسي طبيعياً في الورق؛ مساحة بيضاء واسعة، وعبارات قصيرة باهتة مكتوبة بخط اليد وختم بريد واحد خافت عند الزوايا.",
+    "when": "أشياء صغيرة ومشاهد من نافذة تلتقطها بعفوية أثناء السفر: حقيبة سفر، دفتر ملاحظات، بوصلة، ومناظر خارج نافذة القطار.",
+    "tagline": "يرسم الانطباع الذي تتركه الصورة بعد مشاهدتها، لا كل ما فيها: صفحة من دفتر رحلات قديم بالحبر الخفيف والألوان المائية الفاتحة.",
     "look": "لا يبقى إلا بضع إشارات تمثّل الصورة، تُرسم بخط حبر خفيف وألوان مائية شفافة تنتشر انتشاراً طبيعياً وتحتفظ بحبيبات الصبغة وتوقفات الفرشاة. الألوان أكثر إشراقاً وصفاءً من الأصل: أزرق السماء، أزرق البحيرة المخضر، أخضر غضّ، أصفر دافئ، برتقالي مرجاني، وردي خوخي، مع مساحات كثيرة من الورق الأبيض الدافئ تمنح الصورة متنفساً، ولمسة برتقالية دافئة أو ذهبية كضوء الشمس. قد يكون العنصر صغيراً أو بعيداً عن المركز أو ملاصقاً للحافة، ولا يظهر ختم أو قصاصة كولاج إلا مرة أو مرتين. يرافقه سطر أو سطران بخط يشبه خط اليد: اسم مكان أو عبارة قصيرة أو ملاحظة.",
-    "traits": ["دفتر رحلات قديم", "ألوان مائية فاتحة", "حبر خفيف", "ورق", "حكاية غير مكتملة", "ألوان مشرقة صافية"],
+    "traits": ["دفتر رحلات قديم", "ألوان مائية فاتحة", "حبر خفيف", "ورق", "سرد غير مكتمل", "إشراق وصفاء"],
     "good": [
       "أماكن من رحلة: بلدة ساحلية، مقهى على ناصية شارع، كوخ جبلي، رصيف على بحيرة",
       "أجزاء مشمسة وملوّنة من منظر: شجرة مزهرة، قارب صغير، نافذة زرقاء",
