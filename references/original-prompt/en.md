@@ -1,27 +1,27 @@
-请将我上传的每一张照片分别制作成一张独立的高级极简设计海报，不多图拼接，每张照片单独输出。整体采用3:4竖版构图，上下两个区域高度严格1:1，各占画面50%。
+Please turn each photo I upload into its own high-end minimalist poster. Do not combine multiple photos into one image; output each photo separately. Use an overall 3:4 portrait composition, with the upper and lower areas exactly equal in height at 1:1, each occupying 50% of the image.
 
-上半部分保留原始照片，保持主体结构、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术摄影和展览视觉质感。为适配画幅，可以自然扩展天空、地面或环境背景，但不得拉伸、扭曲或改变主体。
+Keep the original photo in the upper area, preserving the subject's structure, realistic texture, natural light and shadow, and original colour mood. Apply only subtle, refined colour grading to give it the look of art photography and an exhibition-quality visual presentation. To fit the frame, the sky, ground, or environmental background may be extended naturally, but do not stretch, distort, or alter the subject.
 
-下半部分提取照片中最具识别性的**主体、轮廓、结构、姿态与叙事关系**，围绕原图的含义、情绪、象征、文化联想与心理张力进行重新表达。不要复制完整场景，不要保留所有对象，而是主动删除无关信息，只留下能够代表原物精神的关键视觉线索，将真实世界转化为一个被时间保存下来的私人记忆片段。
+In the lower area, extract the most recognisable **subject, outline, structure, pose, and narrative relationship** from the photo. Re-express them around the meaning, emotion, symbolism, cultural associations, and psychological tension of the original image. Do not copy the complete scene or retain every object. Actively remove irrelevant information, keeping only the key visual cues that represent the spirit of the original, and turn the real world into a fragment of private memory preserved by time.
 
-采用 Vintage Travel Journal / Mixed Media Watercolor Illustration / Nostalgic Editorial Illustration 的视觉语言，将主体以淡水彩、轻墨线稿、纸张肌理和少量复古记录元素重新组织。重点表现“观看之后留下的印象”，而不是“看到什么画什么”。
+Use the visual language of Vintage Travel Journal / Mixed Media Watercolor Illustration / Nostalgic Editorial Illustration to reorganise the subject with pale watercolour, delicate ink linework, paper texture, and a few vintage documentary elements. Focus on “the impression left after looking”, rather than “painting whatever is in front of you”.
 
-构图保持**极度留白与不完整叙事**。主体可小尺度呈现，可偏心、贴边、局部裁切或悬置于空白之中，根据原图自身的方向、比例和情绪自由安排。让留白成为空气、距离、时间和想象空间，使画面像一本旧旅行手册中被保存下来的一页，而不是完整风景展示。
+Keep the composition **extremely sparse, with an intentionally incomplete narrative**. The subject may be shown at a small scale, off-centre, close to the edge of the frame, partially cropped, or suspended in blank space. Arrange it freely according to the direction, proportions, and mood of the original image. Let the blank space become air, distance, time, and room for imagination, so the image feels like a preserved page from an old travel journal rather than a complete landscape view.
 
-使用透明水彩、淡墨、手绘线条、轻微纸张纹理和混合媒介质感。保留水彩自然扩散、颜料颗粒、笔触停顿和轻微不完美，但避免过度装饰。文字、印记、拼贴元素仅作为极少量情绪线索存在，不承担主体内容。
+Use transparent watercolour, light ink, hand-drawn lines, subtle paper texture, and a mixed-media feel. Preserve the natural spread of watercolour, pigment granulation, interruptions in the brushwork, and slight imperfections, but avoid over-decoration. Use text, marks, and collage elements sparingly, only as emotional cues, and do not let them carry the main content.
 
-配色从上方照片中提取最明亮、最鲜活、最具有情绪价值的颜色重新调制，而不是平均复制原始色彩。保留照片本身的色彩基因，同时提高明度、纯净度与空气感，将其转化为清透、温暖、治愈的自然色彩体系。
+Rework the palette using the brightest, most vivid, and most emotionally resonant colours drawn from the photo above, rather than copying the original colours evenly. Preserve the photo's own colour identity while increasing the colours' lightness and purity and the image's airiness, transforming the palette into a clear, warm, soothing natural colour scheme.
 
-采用清澈天空蓝、湖水青、嫩绿、暖黄、珊瑚橙、桃粉等由原图自然推导出的明快色相，通过轻盈的冷暖关系和柔和的色彩层次建立情绪。以大量纯净暖白作为呼吸空间，让主体色彩鲜明但不刺眼；局部暖橙、金黄或粉红作为阳光般的视觉点睛，使画面具有晴朗、鲜活、温暖、轻快且充满生命力的色彩精神。
+Use bright hues naturally derived from the original image, such as clear sky blue, lake turquoise, fresh green, warm yellow, coral orange, and peach pink. Establish the mood through a delicate interplay of warm and cool colours and gentle colour layers. Use plenty of pure warm white as breathing space, keeping the subject's colours vivid but not harsh. Use touches of warm orange, golden yellow, or pink as sunlit visual accents, giving the image a colour mood that is clear, vivid, warm, fresh, and full of life.
 
-避免灰脏、发旧、低沉莫兰迪化、暗褐复古滤镜、过度降低饱和度、荧光色和廉价糖果感。
+Avoid muddy grey, a weathered look, a subdued, desaturated Morandi palette, dark brown vintage filters, excessive desaturation, fluorescent colours, and a cheap candy-like feel.
 
-文字少量介入，根据照片中的地点、主体、情绪或象征意义自由生成简短标题、手写片段或编辑注释。使用**细腻、克制、带有自然书写痕迹与轻微印刷误差的旅行手记式字体**，与留白和主体形成关系，而不是作为普通标题出现。
+Add a small amount of text, freely generating a short title, handwritten fragment, or editorial note based on the place, subject, mood, or symbolic meaning in the photo. Use **delicate, restrained travel-journal-style lettering with natural traces of handwriting and slight printing imperfections**, placing it in visual relation to the blank space and subject rather than presenting it as an ordinary headline.
 
-整体呈现：
-复古旅行档案 × 水彩自然观察 × 私人书信感 × 怀旧编辑插画。
+Overall feel:
+Vintage travel archive × watercolour nature journalling × the feel of a personal letter × nostalgic editorial illustration.
 
-最终效果不是把照片变成一幅更精美的画，而是：
-**从照片中提炼一个被时间保存下来的片刻，让普通场景也能衍生出诗意与记忆。**
+The final result should not turn the photo into a more polished painting, but should:
+**distil from the photo a moment preserved by time, allowing even an ordinary scene to give rise to poetry and memory.**
 
-避免完整风景描绘、信息堆积、装饰拼贴、商业旅行海报、过度水彩化、模板化插画、数字化光滑效果和人工生成感。
+Avoid complete landscape depictions, information overload, decorative collage, commercial travel posters, excessive watercolour treatment, formulaic illustration, digitally smooth effects, and an artificially generated look.
